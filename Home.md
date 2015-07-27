@@ -15,7 +15,7 @@ La giornata del venerdì prevede interventi in sessione parallela in due sale. P
 | ID | **Orario** | **Sala A _Polifemo_** | **Sala B _Amunì_** |
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | 9:30 > 10:00 | Saluto di Benvenuto (a cura di @aborruso)| |
-| 2 | 10-11 | #Petrusino: motore di ricerca siciliano per trovare dati rappresentati su oltre 100 mappe e infografiche online. - **A Cura di**: Ciro Spataro | #IovotOpendata: risultati e impatto dell'iniziativa, possibile scalabilità - **A Cura di**: Giuseppe La Mensa | 
+| 2 | 10-11 | #Petrusino: motore di ricerca siciliano per trovare dati rappresentati su oltre 100 mappe e infografiche online. - **A Cura di**: Ciro Spataro, Andrea Borruso | #IovotOpendata: risultati e impatto dell'iniziativa, possibile scalabilità - **A Cura di**: Giuseppe La Mensa | 
 | 3 | 11-12 | CitiesZen- Applicazioni Open Data per il cittadino - **A Cura di**: Paolo Manuella, Giuseppe Rinella, Priscilla Pirillo, Calogero Mondi | Civic hacking alla catanese con #OpenDataTour e Open Data Hacklab - **A Cura di**: Cristiano Longo   |
 | 4 | 12-13 | Abilitare la pubblica amministrazione attraverso la cultura dei dati e gli Linked Open Data - **A Cura di**: Marco Combetto, Francesca Gleria, Davide Bruno | Linee guida per la consegna della documentazione archeologica, come processo per la semplificazione e apertura dei dati in Provincia di Trento - **A Cura di**: Anna Marras  |
 | - | 13-14:30 | **Pausa Pranzo** e networking |
