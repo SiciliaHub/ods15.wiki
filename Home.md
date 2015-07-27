@@ -34,7 +34,7 @@ La giornata del sabato prevede vari gruppi di lavoro in sessione parallela in va
 Gruppo di lavoro con Giuseppe Reale, Laura Strano, Giuseppe Ragusa, Andrea Nelson Mauro. Verificare, analizzare, monitorare i portali delle PA siciliane per capire qualità e quantità dei dati pubblicati in formato Open e in Amministrazione Trasparente.
 
 #### 2. Cosa sono le mappe e a cosa servono ####
-Con Ciro Spataro, Ilaria Vitellio, Claudia Lamartina: Dal caso di MappiNA al Mappatho. Sessione operativa per conoscere casi d'uso e imparare a utilizzare tool online
+Con Ciro Spataro, Ilaria Vitellio, Claudia Lamartina: Dal caso di MappiNA al Mappathon. Sessione operativa per conoscere casi d'uso e imparare a utilizzare tool online
 **Durata**: 5 ore
 
 #### 3. **#iovotopendata**: costruiamo un progetto più grande ####
@@ -44,3 +44,6 @@ Con Giuseppe La Mensa
 
 ####4. Dalla ricerca dei dati agli Open Data a cinque stelle ####
 Con Marco Alfano e Davide Taibi. Il gruppo di occuperà dell'apertura dei dati e costruirà un laboratorio sui Linked Open Data.
+
+####5. "MiSura Palermo"
+Con Andrea Borruso. Il gruppo di occuperà di creare un indice di valore della città, a partire dai dati aperti disponibili (e non). Quante fermate di autobus, quante scuole, quanti musei, ... in un'area della città? Danno valore a chi vive quei luoghi? Come quantificarlo? Come rappresentarlo?
