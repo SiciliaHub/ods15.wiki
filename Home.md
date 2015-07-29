@@ -51,5 +51,8 @@ Con Giuseppe La Mensa
 ####4. Dalla ricerca dei dati agli Open Data a cinque stelle ####
 Con Marco Alfano e Davide Taibi. Il gruppo di occuperà dell'apertura dei dati e costruirà un laboratorio sui Linked Open Data.
 
-####5. "MiSura Palermo"
+####5. "MiSura Palermo" ####
 Con Andrea Borruso. Il gruppo di occuperà di creare un indice di valore della città, a partire dai dati aperti disponibili (e non). Quante fermate di autobus, quante scuole, quanti musei, ... in un'area della città? Danno valore a chi vive quei luoghi? Come quantificarlo? Come rappresentarlo?
+
+####6. I dati raccolti dai bambini####
+Con Giulio Di Chiara. "I nostri sensi come strumenti di rilevamento" - in collaborazione con PalermoScienza 
