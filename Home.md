@@ -55,4 +55,4 @@ Con Marco Alfano e Davide Taibi. Il gruppo di occuperà dell'apertura dei dati e
 Con Andrea Borruso. Il gruppo di occuperà di creare un indice di valore della città, a partire dai dati aperti disponibili (e non). Quante fermate di autobus, quante scuole, quanti musei, ... in un'area della città? Danno valore a chi vive quei luoghi? Come quantificarlo? Come rappresentarlo?
 
 ####6. I dati raccolti dai bambini####
-Con Giulio Di Chiara. "I nostri sensi come strumenti di rilevamento" - in collaborazione con PalermoScienza 
+_Evento destinato ai più piccoli. Numero chiuso_. Con Giulio Di Chiara. "I nostri sensi come strumenti di rilevamento" - in collaborazione con PalermoScienza 
