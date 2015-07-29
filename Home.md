@@ -1,7 +1,7 @@
 # #ODS15 - OpenData Sicilia Summer Edition #
 ####Palermo, 4/5/6 Settembre 2015####
 
-**Programma** per l'evento organizzato da OpenData Sicilia 4/5/6 Settembre a Palermo, presso **Consorzio Arca** (che ringraziamo per l'ospitalità). Maggiori informazioni su [OpendataSicilia.it](http://opendatasicilia.it/ods15) - **Ultimo aggiornamento:** _26 luglio 2015_
+**Programma** per l'evento organizzato da OpenData Sicilia 4/5/6 Settembre a Palermo, presso **Consorzio Arca** (che ringraziamo per l'ospitalità). Maggiori informazioni su [OpendataSicilia.it](http://opendatasicilia.it/ods15) - **Ultimo aggiornamento:** _29 luglio 2015_
 
 #### Iscriviti qui! ####
 [Ecco il link per iscriversi e partecipare](https://www.eventbrite.com/e/biglietti-ods15-opendata-sicilia-summer-edition-456-settembre-2015-palermo-3839875170)
