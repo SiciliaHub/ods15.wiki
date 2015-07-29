@@ -9,6 +9,7 @@
 ---
 
 ###Venerdì 04/09/2015###
+_Location: Consorzio ARCA, Palermo - [Mappa qui](https://www.google.it/maps?q=Consorzio+ARCA+Viale+delle+Scienze,+Edificio+16+90128+Palermo+Italia&es_sm=122&um=1&ie=UTF-8&sa=X&ved=0CAcQ_AUoAWoVChMIxZPv4LSAxwIVoSxyCh3Bcg-m)
 
 La giornata del venerdì prevede interventi in sessione parallela in due sale. Per tutti gli interventi prevediamo una fascia temporale di un'ora. All'interno di questa ora prevediamo
 * 30 minuti di introduzione del relatore
@@ -30,6 +31,8 @@ La giornata del venerdì prevede interventi in sessione parallela in due sale. P
 ---
 
 ###Sabato 05/09/2015###
+**Ore 09:30**
+_Location: Consorzio ARCA, Palermo - [Mappa qui](https://www.google.it/maps?q=Consorzio+ARCA+Viale+delle+Scienze,+Edificio+16+90128+Palermo+Italia&es_sm=122&um=1&ie=UTF-8&sa=X&ved=0CAcQ_AUoAWoVChMIxZPv4LSAxwIVoSxyCh3Bcg-m)
 
 La giornata del sabato prevede vari gruppi di lavoro in sessione parallela in varie sale. Di seguito le proposte
 
