@@ -49,7 +49,7 @@ Con Giuseppe La Mensa
 **Durata**: 5 ore
 
 ####4. Dalla ricerca dei dati agli Open Data a cinque stelle ####
-Con Marco Alfano e Davide Taibi. Il gruppo di occuperà dell'apertura dei dati e costruirà un laboratorio sui Linked Open Data.
+Con Marco Alfano e Davide Taibi. Il gruppo si occuperà del processo di apertura dei dati dalla ricerca alla loro pubblicazione a cinque stelle. La prima fase consisterà nell'individuazione di dati disponibili nei siti della PA, ma non in formato aperto. Successivamente i dati verranno trasformati in dataset a 3 stelle e verranno arricchiti con i relativi metadati. Infine l'applicazione di specifiche metodologie consentirà di rendere i dati a 5 stelle (Linked Data) collegandoli con dataset esistenti. Durata: 5 ore
 
 ####5. "MiSura Palermo" ####
 Con Andrea Borruso. Il gruppo di occuperà di creare un indice di valore della città, a partire dai dati aperti disponibili (e non). Quante fermate di autobus, quante scuole, quanti musei, ... in un'area della città? Danno valore a chi vive quei luoghi? Come quantificarlo? Come rappresentarlo?
