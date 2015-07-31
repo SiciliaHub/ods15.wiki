@@ -25,7 +25,7 @@ La giornata del venerdì prevede interventi in sessione parallela in due sale. P
 | - | 13-14:30 | **Pausa Pranzo** e networking (quota € 7 procapite) |
 | 5 | 15-16 | Linked Data: Cosa sono e perché sono importanti - **A Cura di**: Davide Taibi | I dati liberati: pubblicità e trasparenza dell’azione amministrativa contro la corruzione e le mafie - **A Cura di**: Umberto di Maggio |
 | 6 | 16-17 | Linked Open Data per l'Ambiente: il percorso partecipato del progetto SmartOpenData - **A cura di**: Jesse Marsh e Giovanni Vacante | Registro ANAC e Indice PA: i conti non tornano? - **A Cura di**: Giuseppe Ragusa |
-| 7 | 17-18 | Un portale open data per il cittadino nel campo della salute - **A Cura di**: Marco Alfano, Carlo Mondi, Giuseppe Rinella, Davide Taibi | Controllo sociale contro sprechi  e corruzione: dall'accesso civico all'analisi di una sezione di AT, tra norme e dati - **A Cura di**: Laura Strano |
+| 7 | 17-18 | L'intervento "Un portale open data per il cittadino nel campo della salute" è a cura di: Marco Alfano, Calogero Mondi, Giuseppe Rinella, Davide Taibi. | Controllo sociale contro sprechi  e corruzione: dall'accesso civico all'analisi di una sezione di AT, tra norme e dati - **A Cura di**: Laura Strano |
 | 8 | 18-19 | Un'analisi dei dati della Regione Siciliana in prospettiva Open Data - **A cura di**: Marco Alfano | PA digitale: il sito web della Pubblica Amministrazione, dati e formati - **A cura di**: Mario Grimaldi |
 
 ---
