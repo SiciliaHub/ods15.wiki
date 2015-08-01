@@ -36,8 +36,8 @@ _Location: Consorzio ARCA, Palermo - [Mappa qui](https://www.google.it/maps?q=Co
 
 La giornata del sabato prevede vari gruppi di lavoro in sessione parallela in varie sale. Di seguito le proposte
 
-#### 1. Monitoraggio Open Data e Amministrazione Trasparente sulle PA Siciliane ####
-Gruppo di lavoro con Giuseppe Reale, Laura Strano, Giuseppe Ragusa, Andrea Nelson Mauro. Verificare, analizzare, monitorare i portali delle PA siciliane per capire qualità e quantità dei dati pubblicati in formato Open e in Amministrazione Trasparente.
+#### 1. Monitoraggio Open Data e Amministrazione Trasparente sulle PA Siciliane: dalla ricerca agli OpenData a Cinque Stelle ####
+Gruppo di lavoro con Giuseppe Reale, Laura Strano, Giuseppe Ragusa, Davide Taibi, Marco Alfano, Andrea Nelson Mauro. Verificare, analizzare, monitorare i portali delle PA siciliane per capire qualità e quantità dei dati pubblicati in formato Open e in Amministrazione Trasparente. Il gruppo si occuperà del processo di apertura dei dati dalla ricerca alla loro pubblicazione a cinque stelle (Linked Data) collegandoli con dataset esistenti. Durata: 5 ore
 
 #### 2. Cosa sono le mappe e a cosa servono ####
 Con Ciro Spataro, Ilaria Vitellio, Claudia Lamartina: Dal caso di MappiNA al Mappathon. Sessione operativa per conoscere casi d'uso e imparare a utilizzare tool online
@@ -48,11 +48,8 @@ Gruppo di lavoro per confrontarsi su dati, metodi e prospettive, dopo aver parte
 Con Giuseppe La Mensa
 **Durata**: 5 ore
 
-####4. Dalla ricerca dei dati agli Open Data a cinque stelle ####
-Con Marco Alfano e Davide Taibi. Il gruppo si occuperà del processo di apertura dei dati dalla ricerca alla loro pubblicazione a cinque stelle. La prima fase consisterà nell'individuazione di dati disponibili nei siti della PA, ma non in formato aperto. Successivamente i dati verranno trasformati in dataset a 3 stelle e verranno arricchiti con i relativi metadati. Infine l'applicazione di specifiche metodologie consentirà di rendere i dati a 5 stelle (Linked Data) collegandoli con dataset esistenti. Durata: 5 ore
-
-####5. "MiSura Palermo" ####
+####4. "MiSura Palermo" ####
 Con Andrea Borruso. Il gruppo di occuperà di creare un indice di valore della città, a partire dai dati aperti disponibili (e non). Quante fermate di autobus, quante scuole, quanti musei, ... in un'area della città? Danno valore a chi vive quei luoghi? Come quantificarlo? Come rappresentarlo?
 
-####6. I dati raccolti dai bambini####
+####5. I dati raccolti dai bambini####
 _Evento destinato ai più piccoli. Numero chiuso_. Con Giulio Di Chiara. "I nostri sensi come strumenti di rilevamento" - in collaborazione con PalermoScienza 
