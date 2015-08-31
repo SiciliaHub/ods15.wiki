@@ -23,11 +23,11 @@ La giornata del venerdì prevede interventi in sessione parallela in due sale. P
 | 1 | 9:30 > 10:00 | Saluto di Benvenuto (a cura di @aborruso)| |
 | 2 | 10-11 | #Petrusino: motore di ricerca siciliano per trovare dati rappresentati su oltre 100 mappe e infografiche online. - **A Cura di**: Ciro Spataro, Andrea Borruso | #IovotOpendata: risultati e impatto dell'iniziativa, possibile scalabilità - **A Cura di**: Giuseppe La Mensa | 
 | 3 | 11-12 | Abilitare la pubblica amministrazione attraverso la cultura dei dati e gli Linked Open Data - **A Cura di**: Marco Combetto, Francesca Gleria, Davide Bruno | Civic hacking alla catanese con #OpenDataTour e Open Data Hacklab - **A Cura di**: Cristiano Longo   |
-| 4 | 12-13 | CitiesZen- Applicazioni Open Data per il cittadino - **A Cura di**: Paolo Manuella, Giuseppe Rinella, Priscilla Pirillo, Calogero Mondi | Linee guida per la consegna della documentazione archeologica, come processo per la semplificazione e apertura dei dati in Provincia di Trento - **A Cura di**: Anna Marras  |
+| 4 | 12-13 | CitiesZen- Applicazioni Open Data per il cittadino - **A Cura di**: Paolo Manuella, Giuseppe Rinella, Priscilla Pirillo, Calogero Mondi | I dati liberati: pubblicità e trasparenza dell’azione amministrativa contro la corruzione e le mafie - **A Cura di**: Umberto di Maggio |
 | - | 13-14:30 | **Pausa Pranzo** e networking (quota € 7 procapite) |
 | 5 | 15-16 | Linked Data: Cosa sono e perché sono importanti - **A Cura di**: Davide Taibi | Il progetto veneziano Open Data #acqualta e le successive applicazioni realizzate con CleverPole, misuratore di livello e di moto ondoso - **A cura di**: Oreste Venier |
 | 6 | 16-17 | Un'analisi dei dati della Regione Siciliana in prospettiva Open Data - **A cura di**: Marco Alfano | Registro ANAC e Indice PA: i conti non tornano? - **A Cura di**: Giuseppe Ragusa |
-| 7 | 17-18 | Un portale open data per il cittadino nel campo della salute - A cura di: Marco Alfano, Calogero Mondi, Giuseppe Rinella, Davide Taibi | I dati liberati: pubblicità e trasparenza dell’azione amministrativa contro la corruzione e le mafie - **A Cura di**: Umberto di Maggio |
+| 7 | 17-18 | Un portale open data per il cittadino nel campo della salute - A cura di: Marco Alfano, Calogero Mondi, Giuseppe Rinella, Davide Taibi | Linee guida per la consegna della documentazione archeologica, come processo per la semplificazione e apertura dei dati in Provincia di Trento - **A Cura di**: Anna Marras |
 | 8 | 18-19 | Linked Open Data per l'Ambiente: il percorso partecipato del progetto SmartOpenData - **A cura di**: Jesse Marsh e Giovanni Vacante | PA digitale: il sito web della Pubblica Amministrazione, dati e formati - **A cura di**: Mario Grimaldi |
 
 ---
