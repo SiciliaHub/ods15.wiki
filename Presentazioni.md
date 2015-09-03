@@ -2,4 +2,4 @@
 
 [Open Data, cosa sono e a cosa servono; formazione diretta all'Ordine dei Giornalisti della Sicilia, a cura di Ciro Spataro](https://docs.google.com/presentation/d/1cdpwePW0cUfUs2AJFyQvLV2_him_GA4ZbkpGz0ZjYZc)
 
-[Petrusino, piattaforma di conoscena del territorio che usa i dati, di Ciro Spataro](https://docs.google.com/presentation/d/1BEqjee6n4eFcRqrx9RgcpfqkiCjTsR5OS-ZAltb3DWg/)
+[Petrusino, piattaforma di conoscenza del territorio che usa i dati, di Ciro Spataro](https://docs.google.com/presentation/d/1BEqjee6n4eFcRqrx9RgcpfqkiCjTsR5OS-ZAltb3DWg/)
