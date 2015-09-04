@@ -4,5 +4,5 @@
 
 [Petrusino, piattaforma di conoscenza del territorio che usa i dati, di Ciro Spataro](https://docs.google.com/presentation/d/1BEqjee6n4eFcRqrx9RgcpfqkiCjTsR5OS-ZAltb3DWg/)
 
-[Civic hacking alla catanese con Open Data _Tour_ e "opendatahacklab"]
+[Civic hacking alla catanese con Open Data _Tour_ e "opendatahacklab", di Cristiano Longo]
 (http://opendatahacklab.github.io/events/odt_ods15.pdf)
