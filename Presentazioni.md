@@ -10,3 +10,4 @@
 * [Progetto “Bigger Data”](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Pres.%20%20BIGGER%20DATA%20%23ODS15%20040915.pdf), di G.Corvisieri, L.Tomasino
 * [PA digitale: il sito web della Pubblica Amministrazione, dati e formati](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/open%20data%20sicilia_PA%20digitale.pdf), di [Mario Grimaldi](https://twitter.com/grimaldi1972)
 * [Un'analisi dei dati della Regione Siciliana in prospettiva Open Data](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ODS%202015%20presentazione%20dati%20regione%20siciliana.ppt), di Marco Alfano
+* [Il progetto veneziano Open Data #acqualta e le successive applicazioni realizzate con CleverPole, misuratore di livello e di moto ondoso](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Presentazione_Venier_PALERMO.pdf), di Oreste Venier
