@@ -21,7 +21,7 @@ La giornata del venerdì prevede interventi in sessione parallela in due sale. P
 | ID | **Orario** | **Sala A _Polifemo_** | **Sala B _Amunì_** |
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | 9:30 > 10:00 | Saluto di Benvenuto (a cura di @aborruso)| |
-| 2 | 10-11 | Parking in Messina. Quando La ZTL Incontra Gli Open Data. - **A Cura di**: Giovanni Pirrotta | Registro ANAC e Indice PA: i conti non tornano? - **A Cura di**: Giuseppe Ragusa | 
+| 2 | 10-11 | [Parking in Messina. Quando La ZTL Incontra Gli Open Data](SkyZone RC305 - 5.8Ghz 8 Channel AV Receiver). - **A Cura di**: Giovanni Pirrotta | Registro ANAC e Indice PA: i conti non tornano? - **A Cura di**: Giuseppe Ragusa | 
 | 3 | 11-12 | Abilitare la pubblica amministrazione attraverso la cultura dei dati e gli Linked Open Data - **A Cura di**: Marco Combetto, Francesca Gleria, Davide Bruno | Civic hacking alla catanese con #OpenDataTour e Open Data Hacklab - **A Cura di**: Cristiano Longo   |
 | 4 | 12-13 | CitiesZen- Applicazioni Open Data per il cittadino - **A Cura di**: Paolo Manuella, Giuseppe Rinella, Priscilla Pirillo, Calogero Mondi | I dati liberati: pubblicità e trasparenza dell’azione amministrativa contro la corruzione e le mafie - **A Cura di**: Umberto di Maggio |
 | - | 13-14:30 | **Pausa Pranzo** e networking (quota € 7.5 procapite) |
