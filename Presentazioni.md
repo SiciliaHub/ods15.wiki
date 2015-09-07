@@ -7,3 +7,4 @@
 (http://opendatahacklab.github.io/events/odt_ods15.pdf)
 * [Parking in Messina. Quando La ZTL Incontra Gli Open Data](http://slides.com/gpirrotta/parking-in-messina-ods15#/), di Giovanni Pirrotta
 * [CitiesZen- Applicazioni Open Data per il cittadino ](http://www.slideshare.net/PaoloManuella/ods-summer-edition-2015-progetto-citieszen-palermo-20150703?ref=http://blog.citieszen.org/2015/09/04/opendata-sicilia-summer-edition-2015-presentazione/), di [Paolo Manuella](https://twitter.com/paolomanuella), [Giuseppe Rinella](https://twitter.com/PeppolinoPoppe), Priscilla Pirillo, Calogero Mondi
+* [Progetto “Bigger Data”](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Pres.%20%20BIGGER%20DATA%20%23ODS15%20040915.pdf) - A cura di G.Corvisieri, L.Tomasino
