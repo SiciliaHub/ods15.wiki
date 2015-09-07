@@ -6,3 +6,4 @@
 * [Civic hacking alla catanese con Open Data _Tour_ e "opendatahacklab", di Cristiano Longo]
 (http://opendatahacklab.github.io/events/odt_ods15.pdf)
 * [Parking in Messina. Quando La ZTL Incontra Gli Open Data](http://slides.com/gpirrotta/parking-in-messina-ods15#/), di Giovanni Pirrotta
+* [CitiesZen- Applicazioni Open Data per il cittadino ](http://www.slideshare.net/PaoloManuella/ods-summer-edition-2015-progetto-citieszen-palermo-20150703?ref=http://blog.citieszen.org/2015/09/04/opendata-sicilia-summer-edition-2015-presentazione/), di [Paolo Manuella](https://twitter.com/paolomanuella), Giuseppe Rinella, Priscilla Pirillo, Calogero Mondi
