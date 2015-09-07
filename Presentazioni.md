@@ -13,3 +13,4 @@
 * [Il progetto veneziano Open Data #acqualta e le successive applicazioni realizzate con CleverPole, misuratore di livello e di moto ondoso](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Presentazione_Venier_PALERMO.pdf), di Oreste Venier
 * [Linked Open Data per l'Ambiente: il percorso partecipato del progetto SmartOpenData](http://www.slideshare.net/jexxon/larpa-e-il-progetto-smartopendata), di Giovanni Vacante
 * [Ma si guadagna con l'Open Data](http://www.slideshare.net/jexxon/ma-si-guadagna-con-lopen-data), di [Jesse Marsh](https://twitter.com/jexxon53)
+* [Registro ANAC e Indice PA: i conti non tornano?](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ANAC%20e%20Indice%20PA%20i%20dati%20sugli%20enti%20non%20tornano.pdf), di [Giuseppe Ragusa](https://twitter.com/giuragu)
