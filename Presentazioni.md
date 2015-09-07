@@ -1,10 +1,7 @@
 **A seguire le presentazioni di #ODS15 del 4 e 5 settembre 2015 presso Arca Incubatore**.
 
-[La registrazione video di 8 ore dell'evento nella sala A](https://youtu.be/BoaqjgUcUM4)
-
-[Open Data, cosa sono e a cosa servono; formazione diretta all'Ordine dei Giornalisti della Sicilia, a cura di Ciro Spataro](https://docs.google.com/presentation/d/1cdpwePW0cUfUs2AJFyQvLV2_him_GA4ZbkpGz0ZjYZc)
-
-[Petrusino, piattaforma di conoscenza del territorio che usa i dati, di Ciro Spataro](https://docs.google.com/presentation/d/1BEqjee6n4eFcRqrx9RgcpfqkiCjTsR5OS-ZAltb3DWg/)
-
-[Civic hacking alla catanese con Open Data _Tour_ e "opendatahacklab", di Cristiano Longo]
+* [La registrazione video di 8 ore dell'evento nella sala A](https://youtu.be/BoaqjgUcUM4)
+* [Open Data, cosa sono e a cosa servono; formazione diretta all'Ordine dei Giornalisti della Sicilia, a cura di Ciro Spataro](https://docs.google.com/presentation/d/1cdpwePW0cUfUs2AJFyQvLV2_him_GA4ZbkpGz0ZjYZc)
+* [Petrusino, piattaforma di conoscenza del territorio che usa i dati, di Ciro Spataro](https://docs.google.com/presentation/d/1BEqjee6n4eFcRqrx9RgcpfqkiCjTsR5OS-ZAltb3DWg/)
+* [Civic hacking alla catanese con Open Data _Tour_ e "opendatahacklab", di Cristiano Longo]
 (http://opendatahacklab.github.io/events/odt_ods15.pdf)
