@@ -11,3 +11,5 @@
 * [PA digitale: il sito web della Pubblica Amministrazione, dati e formati](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/open%20data%20sicilia_PA%20digitale.pdf), di [Mario Grimaldi](https://twitter.com/grimaldi1972)
 * [Un'analisi dei dati della Regione Siciliana in prospettiva Open Data](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ODS%202015%20presentazione%20dati%20regione%20siciliana.ppt), di Marco Alfano
 * [Il progetto veneziano Open Data #acqualta e le successive applicazioni realizzate con CleverPole, misuratore di livello e di moto ondoso](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Presentazione_Venier_PALERMO.pdf), di Oreste Venier
+* [Linked Open Data per l'Ambiente: il percorso partecipato del progetto SmartOpenData](http://www.slideshare.net/jexxon/larpa-e-il-progetto-smartopendata), di Giovanni Vacante
+* [Ma si guadagna con l'Open Data](http://www.slideshare.net/jexxon/ma-si-guadagna-con-lopen-data), di [Jesse Marsh](https://twitter.com/jexxon53)
