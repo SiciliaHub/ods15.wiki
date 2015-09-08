@@ -15,3 +15,5 @@
 * [Ma si guadagna con l'Open Data](http://www.slideshare.net/jexxon/ma-si-guadagna-con-lopen-data), di [Jesse Marsh](https://twitter.com/jexxon53)
 * [Registro ANAC e Indice PA: i conti non tornano?](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ANAC%20e%20Indice%20PA%20i%20dati%20sugli%20enti%20non%20tornano.pdf), di [Giuseppe Ragusa](https://twitter.com/giuragu)
 * [Un portale open data per il cittadino nel campo della salute](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ODS2015_health_opendata.pdf), di Marco Alfano, Calogero Mondi, Giuseppe Rinella, Davide Taibi
+* [Linee guida per la consegna della documentazione archeologica, come processo per la semplificazione e apertura dei dati in Provincia di Trento](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ODS15_1.pdf), di Anna Marras
+* [Abilitare la pubblica amministrazione attraverso la cultura dei dati e gli Linked Open Data](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Pubblica%20amministrazione%20%20cultura%20del%20dato%20e%20linked%20data.pdf), di Marco Combetto, Francesca Gleria e Davide Bruno
