@@ -14,3 +14,4 @@
 * [Linked Open Data per l'Ambiente: il percorso partecipato del progetto SmartOpenData](http://www.slideshare.net/jexxon/larpa-e-il-progetto-smartopendata), di Giovanni Vacante
 * [Ma si guadagna con l'Open Data](http://www.slideshare.net/jexxon/ma-si-guadagna-con-lopen-data), di [Jesse Marsh](https://twitter.com/jexxon53)
 * [Registro ANAC e Indice PA: i conti non tornano?](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ANAC%20e%20Indice%20PA%20i%20dati%20sugli%20enti%20non%20tornano.pdf), di [Giuseppe Ragusa](https://twitter.com/giuragu)
+* [Un portale open data per il cittadino nel campo della salute](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/ODS2015_health_opendata.pdf), di Marco Alfano, Calogero Mondi, Giuseppe Rinella, Davide Taibi
