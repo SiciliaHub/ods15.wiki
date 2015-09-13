@@ -5,7 +5,7 @@
 * [Petrusino, piattaforma di conoscenza del territorio che usa i dati, di Ciro Spataro](https://docs.google.com/presentation/d/1BEqjee6n4eFcRqrx9RgcpfqkiCjTsR5OS-ZAltb3DWg/)
 * [Civic hacking alla catanese con Open Data _Tour_ e "opendatahacklab", di Cristiano Longo]
 (http://opendatahacklab.github.io/events/odt_ods15.pdf)
-* [Parking in Messina. Quando La ZTL Incontra Gli Open Data](http://slides.com/gpirrotta/parking-in-messina-ods15#/), di Giovanni Pirrotta
+* [Parking in Messina. Quando La ZTL Incontra Gli Open Data](http://slides.com/gpirrotta/parking-in-messina-ods15#/), di [Giovanni Pirrotta](http://giovanni.pirrotta.it)
 * [CitiesZen- Applicazioni Open Data per il cittadino ](http://www.slideshare.net/PaoloManuella/ods-summer-edition-2015-progetto-citieszen-palermo-20150703?ref=http://blog.citieszen.org/2015/09/04/opendata-sicilia-summer-edition-2015-presentazione/), di [Paolo Manuella](https://twitter.com/paolomanuella), [Giuseppe Rinella](https://twitter.com/PeppolinoPoppe), Priscilla Pirillo, Calogero Mondi
 * [Progetto “Bigger Data”](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/Pres.%20%20BIGGER%20DATA%20%23ODS15%20040915.pdf), di G.Corvisieri, L.Tomasino
 * [PA digitale: il sito web della Pubblica Amministrazione, dati e formati](https://github.com/SiciliaHub/ods15/raw/master/resources/presentazioni/open%20data%20sicilia_PA%20digitale.pdf), di [Mario Grimaldi](https://twitter.com/grimaldi1972)
