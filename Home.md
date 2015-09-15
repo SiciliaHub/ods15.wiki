@@ -9,7 +9,7 @@
 
 -------
 
-**Programma** per l'evento organizzato da OpenData Sicilia 4/5/6 Settembre a Palermo, presso **[Consorzio Arca](http://www.consorzioarca.it/index.php/it/)** (che ringraziamo per l'ospitalità). Maggiori informazioni su [OpendataSicilia.it](http://opendatasicilia.it/ods15) - **Ultimo aggiornamento:** _5 Agosto 2015_
+**Programma** per l'evento organizzato da OpenData Sicilia 4/5/6 Settembre a Palermo, presso **[Consorzio Arca](http://www.consorzioarca.it/index.php/it/)** (che ringraziamo per l'ospitalità). Maggiori informazioni su [OpendataSicilia.it](http://opendatasicilia.it/ods15).
 
 ---
 
