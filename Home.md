@@ -9,5 +9,5 @@
 
 #####Leggi il post con il quale i protagonisti raccontano i risultati dell'iniziativa > [clicca qui](http://opendatasicilia.it/2015/09/15/ods15-il-primo-grande-raduno-sugli-opendata-in-sicilia-raccontato-dai-protagonisti/)#####
 
-#####Guarda lo Storify coi cannoli #nonSoloCuffaro regalati ad Andrea Borruso ;) > [clicca qui](https://storify.com/aborruso/ods15-55f549348a7fe5d26b5f045b?utm_campaign=website&utm_source=email&utm_medium=email)#####
+#####Guarda lo Storify coi cannoli #nonSoloCuffaro regalati ad Andrea Borruso ;) > [clicca qui](https://storify.com/public/templates/slideshow/index.html?src=//storify.com/aborruso/ods15-55f549348a7fe5d26b5f045b#1)#####
 
