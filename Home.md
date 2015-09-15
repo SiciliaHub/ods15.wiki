@@ -5,7 +5,7 @@
 
 -------
 
-- #####Vai alle presentazioni dei relatori! > [clicca qui](https://github.com/SiciliaHub/ods15/wiki/Presentazioni)#####
+####Vai alle presentazioni dei relatori! > [clicca qui](https://github.com/SiciliaHub/ods15/wiki/Presentazioni)####
 
 -------
 
