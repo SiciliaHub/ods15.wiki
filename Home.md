@@ -1,12 +1,15 @@
 # #ODS15 - OpenData Sicilia Summer Edition #
 ####Palermo, 4/5/6 Settembre 2015####
 
-**Descrizione**: _OpenData Sicilia Summer Edition_ è un evento dedicato a promuovere la trasparenza e gli open data, attraverso la partecipazione e la diffusione di competenze digitali. Grazie a trenta tra organizzatori, speaker, attivisti ed esperti di dati, verranno organizzati talk, seminari e workshop operativi venerdì 4 e sabato 5 settembre negli spazio messi a disposizione dal Consorzio Arca. La partecipazione è gratuita, come tutto l'evento e l'organizzazione delle attività. Chiunque può venire a dare un'occhiata o a sporcarsi un po' le mani lavorando sui dati. Ti va di venire? ;-)
+**Descrizione**: _OpenData Sicilia Summer Edition_ è un evento dedicato a promuovere la trasparenza e gli open data, attraverso la partecipazione e la diffusione di competenze digitali. Grazie a trenta tra organizzatori, speaker, attivisti ed esperti di dati, sono stati organizzati talk, seminari e workshop operativi venerdì 4 e sabato 5 settembre negli spazio messi a disposizione dal Consorzio Arca con **oltre 100* tra partecipanti e iscritti. 
+
+-------
+
+#####Vai alle presentazioni dei relatori! > [clicca qui](https://github.com/SiciliaHub/ods15/wiki/Presentazioni)#####
+
+-------
 
 **Programma** per l'evento organizzato da OpenData Sicilia 4/5/6 Settembre a Palermo, presso **[Consorzio Arca](http://www.consorzioarca.it/index.php/it/)** (che ringraziamo per l'ospitalità). Maggiori informazioni su [OpendataSicilia.it](http://opendatasicilia.it/ods15) - **Ultimo aggiornamento:** _5 Agosto 2015_
-
-#### Iscriviti qui! ####
-[Ecco il link per iscriversi e partecipare](https://www.eventbrite.com/e/biglietti-ods15-opendata-sicilia-summer-edition-456-settembre-2015-palermo-3839875170)
 
 ---
 
